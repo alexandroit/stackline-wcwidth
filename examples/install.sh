@@ -1,1 +1,1 @@
-npm install @stackline/wcwidth@1.0.4
+npm install @stackline/wcwidth@1.0.5
